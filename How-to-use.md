@@ -6,7 +6,8 @@ To be able to use the application it is necessary to log in with the following c
 }
 ```
 to have all the permissions, or you can create a new account as a basic user.
-Get colors:
+
+Get a color:
 | Name        | Number      |
 |-------------|-------------|
 | Abalone     | 50YR 76/087 |
